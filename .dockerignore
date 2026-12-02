@@ -1,0 +1,50 @@
+# Version control & CI
+.git
+.gitignore
+.gitattributes
+.github
+
+# Dependencies, build artifacts & local embedded DB data
+node_modules
+dist
+build
+coverage
+.nyc_output
+*.tsbuildinfo
+data
+
+# Environment & secret files (never bake secrets into Docker images!)
+.env
+.env.*
+
+# Logs & temporary files
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.temp
+.tmp
+
+# Tests & test config (not needed in production image)
+test
+**/*.spec.ts
+**/*.e2e-spec.ts
+vitest.config*.ts
+
+# Documentation & local editor/agent config
+*.md
+.vscode
+.idea
+.agents
+.oxlintrc.json
+.prettierrc
+.DS_Store
+Thumbs.db
+
+# Docker & DB bootstrap scripts (mounted by Compose, not needed in API image)
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+sql

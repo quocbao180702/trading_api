@@ -1,4 +1,4 @@
-CREATE SCHEMA "app";
+CREATE SCHEMA IF NOT EXISTS "app";
 --> statement-breakpoint
 CREATE TABLE "app"."accounts" (
 	"id" text PRIMARY KEY NOT NULL,
